@@ -1,8 +1,8 @@
 # AI-Powered Smart Expense Tracker
 
-AI-Powered Smart Expense Tracker is a frontend web application developed using **HTML, CSS, and JavaScript**. The project helps users record daily expenses, track monthly spending, manage a budget, and receive smart saving suggestions.
+AI-Powered Smart Expense Tracker is a frontend web application developed using **HTML, CSS, and JavaScript**. It helps users record daily expenses, manage monthly budgets, view category-wise spending, and receive smart saving suggestions.
 
-The application uses **rule-based AI logic** to automatically suggest expense categories based on keywords entered by the user. It also uses browser **LocalStorage** to save expenses and budget details, so the data remains available even after refreshing the page.
+The project uses **rule-based AI logic** to automatically suggest an expense category based on the title entered by the user. It also uses browser **LocalStorage** to save expense records and budget details, so the data remains available even after refreshing the page.
 
 ## Features
 
@@ -12,7 +12,7 @@ The application uses **rule-based AI logic** to automatically suggest expense ca
 - Total expense calculation
 - Remaining budget display
 - Budget warning when spending exceeds the limit
-- Category-wise spending summary
+- Category-wise spending summary with visual bars
 - Smart saving suggestions
 - Edit and delete expense records
 - Data persistence using LocalStorage
@@ -28,21 +28,27 @@ The application uses **rule-based AI logic** to automatically suggest expense ca
 ## Project Modules
 
 ### 1. Expense Entry Module
+
 Allows users to enter expense details such as title, amount, category, date, and payment mode.
 
 ### 2. AI Category Prediction Module
+
 Suggests a suitable category automatically based on keywords in the expense title.
 
 ### 3. Dashboard Module
+
 Displays total expenses, budget amount, remaining balance, and transaction count.
 
 ### 4. Category Summary Module
+
 Shows category-wise spending using visual spending bars.
 
 ### 5. Smart Suggestion Module
+
 Generates saving suggestions based on budget usage and spending patterns.
 
 ### 6. LocalStorage Module
+
 Stores expense records and budget values in the browser.
 
 ## How to Run the Project
@@ -55,46 +61,3 @@ Stores expense records and budget values in the browser.
 index.html
 style.css
 script.js
-```
-
-4. Open `index.html` in a browser.
-
-Or run this command in the VS Code terminal on Windows:
-
-```bash
-start index.html
-```
-
-You can also use the **Live Server** extension in VS Code for a better development experience.
-
-## Folder Structure
-
-```text
-AI-Powered-Smart-Expense-Tracker/
-│
-├── index.html
-├── style.css
-├── script.js
-└── README.md
-```
-
-## Future Enhancements
-
-- Add user login and authentication
-- Store data in a backend database
-- Add monthly PDF report generation
-- Add income tracking
-- Add savings goal feature
-- Add advanced charts
-- Add cloud synchronization
-- Add real machine learning model for category prediction
-
-## Conclusion
-
-This project demonstrates how a simple web application can help users manage personal expenses effectively. It combines frontend web development, LocalStorage, dynamic calculations, and rule-based AI logic to create a useful and easy-to-use expense tracking system.
-
-## Author
-
-**Kondapaturi Yaswanth Kumar**  
-MCA Student  
-SRM Institute of Science and Technology
